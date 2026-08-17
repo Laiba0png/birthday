@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Abdullah ♡</title>
+
+<style>
+
+/* =========================
+   BASIC
+========================= */
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    min-height:100vh;
+    background:#f8eee8;
+    color:#60352f;
+    font-family:"Trebuchet MS", Arial, sans-serif;
+    overflow-x:hidden;
+}
+
+/* Soft background glow */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(
+        circle at 15% 20%,
+        rgba(255,255,255,.9),
+        transparent 25%
+    ),
+    radial-gradient(
+        circle at 85% 80%,
+        rgba(224,180,170,.25),
+        transparent 30%
+    );
+
+    pointer-events:none;
+}
+
+/* =========================
+   PAGES
+========================= */
+
+.page{
+    min-height:100vh;
+
+    display:none;
+
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    padding:35px 20px;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.page.active{
+    display:flex;
+
+    animation:pageIn .8s ease;
+}
+
+@keyframes pageIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.content{
+    width:100%;
+    max-width:700px;
+
+    position:relative;
+    z-index:5;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+h1{
+    font-family:"Trebuchet MS", Arial, sans-serif;
+
+    font-size:clamp(45px,9vw,78px);
+
+    font-weight:700;
+
+    line-height:1.08;
+
+    margin-bottom:20px;
+
+    letter-spacing:-1px;
+}
+
+h2{
+    font-family:"Trebuchet MS", Arial, sans-serif;
+
+    font-size:clamp(30px,7vw,55px);
+
+    font-weight:700;
+}
+
+.subtitle{
+    font-size:20px;
+
+    font-style:italic;
+
+    color:#8a625b;
+
+    margin-bottom:35px;
+
+    line-height:1.6;
+}
+
+.script{
+    font-family:cursive;
+
+    font-size:30px;
+
+    color:#8b5149;
+
+    margin-bottom:10px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+
+    font-family:"Trebuchet MS", Arial, sans-serif;
+
+    font-size:17px;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:40px;
+
+    background:#743c35;
+
+    color:white;
+
+    cursor:pointer;
+
+    margin:7px;
+
+    box-shadow:
+    0 10px 25px rgba(93,48,42,.18);
+
+    transition:.3s;
+}
+
+button:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.02);
+
+    box-shadow:
+    0 15px 30px rgba(93,48,42,.25);
+}
+
+.secondary{
+
+    background:#ead9d0;
+
+    color:#693b35;
+}
+
+/* =========================
+   FLOATING DECORATIONS
+========================= */
+
+.float{
+
+    position:absolute;
+
+    font-size:28px;
+
+    opacity:.7;
+
+    animation:
+    float 4s ease-in-out infinite;
+
+    z-index:1;
+}
+
+.f1{
+    top:10%;
+    left:9%;
+}
+
+.f2{
+    top:17%;
+    right:10%;
+
+    animation-delay:1s;
+}
+
+.f3{
+    bottom:15%;
+    left:12%;
+
+    animation-delay:2s;
+}
+
+.f4{
+    bottom:12%;
+    right:12%;
+
+    animation-delay:1.5s;
+}
+
+.f5{
+    top:45%;
+    left:5%;
+
+    font-size:20px;
+}
+
+.f6{
+    top:40%;
+    right:5%;
+
+    font-size:20px;
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:
+        translateY(0)
+        rotate(-5deg);
+    }
+
+    50%{
+        transform:
+        translateY(-14px)
+        rotate(7deg);
+    }
+}
+
+/* =========================
+   PAGE 1
+========================= */
+
+.intro-card{
+
+    padding:55px 30px;
+
+    background:
+    rgba(255,250,246,.75);
+
+    border:
+    1px solid rgba(125,70,60,.12);
+
+    border-radius:35px;
+
+    box-shadow:
+    0 20px 60px rgba(91,48,42,.1);
+
+    backdrop-filter:blur(6px);
+}
+
+.small-line{
+
+    width:70px;
+
+    height:1px;
+
+    background:#9d6b61;
+
+    margin:
+    0 auto 25px;
+}
+
+/* =========================
+   PAGE 2
+========================= */
+
+.birthday-card{
+
+    background:#fffaf7;
+
+    border:
+    1px solid #ead8ce;
+
+    border-radius:35px;
+
+    padding:55px 25px;
+
+    box-shadow:
+    0 20px 60px rgba(88,44,39,.12);
+}
+
+.cake{
+
+    font-size:65px;
+
+    margin-bottom:18px;
+
+    animation:
+    bounce 2s infinite;
+}
+
+@keyframes bounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+/* =========================
+   PAGE 3
+========================= */
+
+.wish-card{
+
+    background:
+    rgba(255,250,247,.78);
+
+    border-radius:40px;
+
+    padding:50px 25px;
+
+    box-shadow:
+    0 20px 70px rgba(85,45,40,.1);
+}
+
+.number{
+
+    font-family:cursive;
+
+    font-size:190px;
+
+    line-height:.8;
+
+    color:#713a34;
+
+    text-shadow:
+    0 5px 25px
+    rgba(113,58,52,.15);
+
+    animation:
+    glow 2.5s infinite alternate;
+}
+
+@keyframes glow{
+
+    from{
+        text-shadow:
+        0 5px 15px
+        rgba(113,58,52,.1);
+    }
+
+    to{
+        text-shadow:
+        0 5px 35px
+        rgba(113,58,52,.35);
+    }
+}
+
+.wish-text{
+
+    font-size:23px;
+
+    line-height:1.6;
+
+    font-style:italic;
+
+    margin:30px 0;
+}
+
+/* =========================
+   PAGE 4
+   ENVELOPE
+========================= */
+
+.envelope-area{
+
+    width:350px;
+
+    height:290px;
+
+    position:relative;
+
+    margin:
+    10px auto 20px;
+
+    cursor:pointer;
+}
+
+.envelope{
+
+    position:absolute;
+
+    width:310px;
+
+    height:195px;
+
+    left:20px;
+
+    top:60px;
+
+    background:#71332f;
+
+    border-radius:8px;
+
+    box-shadow:
+    0 20px 40px
+    rgba(70,35,30,.25);
+
+    overflow:hidden;
+
+    transition:.4s;
+}
+
+.envelope-area:hover
+.envelope{
+
+    transform:
+    translateY(-8px);
+}
+
+.envelope:before{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    background:#82413b;
+
+    transform:rotate(45deg);
+
+    left:45px;
+
+    top:-125px;
+}
+
+.envelope:after{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    background:#5f2927;
+
+    transform:rotate(45deg);
+
+    left:45px;
+
+    bottom:-125px;
+}
+
+.envelope-text{
+
+    position:absolute;
+
+    z-index:5;
+
+    color:#fff4ed;
+
+    width:100%;
+
+    top:72px;
+
+    font-family:cursive;
+
+    font-size:35px;
+}
+
+.teddy{
+
+    position:absolute;
+
+    font-size:65px;
+
+    z-index:8;
+}
+
+.t1{
+    left:-18px;
+    bottom:5px;
+}
+
+.t2{
+    right:-15px;
+    top:15px;
+}
+
+.envelope-heart{
+
+    position:absolute;
+
+    font-size:32px;
+
+    z-index:9;
+}
+
+.eh1{
+    left:0;
+    top:45px;
+}
+
+.eh2{
+    right:0;
+    bottom:20px;
+}
+
+/* =========================
+   PAGE 5
+   LETTER
+========================= */
+
+.letter{
+
+    background:#fffaf6;
+
+    border:
+    1px solid #e1c9bd;
+
+    padding:42px 35px;
+
+    border-radius:12px;
+
+    box-shadow:
+    0 20px 60px
+    rgba(77,39,35,.15);
+
+    position:relative;
+}
+
+.letter::before{
+
+    content:"♡";
+
+    position:absolute;
+
+    top:12px;
+    left:18px;
+
+    font-size:22px;
+
+    color:#b17b70;
+}
+
+.letter::after{
+
+    content:"♡";
+
+    position:absolute;
+
+    bottom:12px;
+    right:18px;
+
+    font-size:22px;
+
+    color:#b17b70;
+}
+
+.letter p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    text-align:left;
+}
+
+.my-love{
+
+    font-family:cursive;
+
+    font-size:38px !important;
+
+    color:#713a34;
+
+    margin-bottom:8px;
+}
+
+.signature{
+
+    text-align:right !important;
+
+    margin-top:25px;
+
+    font-style:italic;
+}
+
+.signature strong{
+
+    font-size:23px;
+}
+
+/* =========================
+   PAGE 6
+   PHOTO GALLERY
+========================= */
+
+.gallery-card{
+
+    background:#fffaf7;
+
+    padding:30px 20px 35px;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 20px 60px
+    rgba(80,40,35,.13);
+}
+
+.photo-frame{
+
+    width:min(86vw,450px);
+
+    height:min(65vh,520px);
+
+    margin:15px auto 25px;
+
+    padding:8px;
+
+    background:white;
+
+    box-shadow:
+    0 12px 35px
+    rgba(70,40,35,.18);
+
+    transform:rotate(-1deg);
+
+    transition:.5s;
+}
+
+.photo-frame:hover{
+
+    transform:
+    rotate(0)
+    scale(1.02);
+}
+
+.photo-frame img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.4s;
+}
+
+/* arrows */
+
+.arrow{
+
+    width:50px;
+
+    height:50px;
+
+    padding:0;
+
+    border-radius:50%;
+
+    font-size:25px;
+
+    margin:
+    5px 18px;
+}
+
+.counter{
+
+    font-size:15px;
+
+    color:#927068;
+
+    margin-top:10px;
+}
+
+/* =========================
+   PAGE 7
+   BUBU
+========================= */
+
+.bubu-card{
+
+    background:#fffaf7;
+
+    padding:50px 25px;
+
+    border-radius:35px;
+
+    box-shadow:
+    0 20px 60px
+    rgba(80,40,35,.12);
+}
+
+.bubu{
+
+    font-size:105px;
+
+    animation:
+    sad 2s ease-in-out infinite;
+}
+
+@keyframes sad{
+
+    0%,100%{
+        transform:rotate(-5deg);
+    }
+
+    50%{
+        transform:rotate(5deg);
+    }
+}
+
+.bubu-question{
+
+    font-size:26px;
+
+    margin:
+    20px 0 28px;
+}
+
+/* =========================
+   CONFETTI
+========================= */
+
+.confetti{
+
+    position:fixed;
+
+    top:-30px;
+
+    z-index:100;
+
+    pointer-events:none;
+
+    font-size:22px;
+
+    animation:
+    fall 3.5s linear forwards;
+}
+
+@keyframes fall{
+
+    to{
+
+        transform:
+        translateY(110vh)
+        rotate(400deg);
+
+        opacity:0;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:520px){
+
+    .intro-card,
+    .birthday-card,
+    .wish-card{
+
+        padding:
+        42px 18px;
+    }
+
+    .number{
+
+        font-size:145px;
+    }
+
+    .envelope-area{
+
+        transform:scale(.85);
+
+        margin-left:auto;
+
+        margin-right:auto;
+    }
+
+    .letter{
+
+        padding:
+        35px 22px;
+    }
+
+    .letter p{
+
+        font-size:16.5px;
+    }
+
+    .photo-frame{
+
+        height:55vh;
+    }
+
+    .float{
+
+        font-size:22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =========================
+     PAGE 1
+========================= -->
+
+<section class="page active" id="page1">
+
+    <div class="float f1">♡</div>
+    <div class="float f2">✦</div>
+    <div class="float f3">♡</div>
+    <div class="float f4">✧</div>
+    <div class="float f5">⋆</div>
+    <div class="float f6">♡</div>
+
+    <div class="content intro-card">
+
+        <div class="small-line"></div>
+
+        <div class="script">
+            a little surprise...
+        </div>
+
+        <h1>
+            It's Your Day ♡
+        </h1>
+
+        <p class="subtitle">
+            I made something special for you
+        </p>
+
+        <button onclick="goTo(2)">
+            Yes, Please ♡
+        </button>
+
+        <button
+            class="secondary"
+            onclick="goTo(7)"
+        >
+            No, Thanks
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PAGE 2
+========================= -->
+
+<section class="page" id="page2">
+
+    <div class="float f1">♡</div>
+    <div class="float f2">🎀</div>
+    <div class="float f3">✦</div>
+    <div class="float f4">♡</div>
+
+    <div class="content birthday-card">
+
+        <div class="cake">
+            🎂
+        </div>
+
+        <div class="script">
+            today is yours...
+        </div>
+
+        <h1>
+            Happy Birthday,<br>
+            Abdullah ♡
+        </h1>
+
+        <p class="subtitle">
+            A little celebration made just for you.
+        </p>
+
+        <button
+            onclick="goTo(3);makeConfetti()"
+        >
+            Keep Going →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PAGE 3
+========================= -->
+
+<section class="page" id="page3">
+
+    <div class="float f1">✦</div>
+    <div class="float f2">♡</div>
+    <div class="float f3">✧</div>
+    <div class="float f4">♡</div>
+
+    <div class="content wish-card">
+
+        <div class="script">
+            another year of you...
+        </div>
+
+        <div class="number">
+            20
+        </div>
+
+        <p class="wish-text">
+
+            Now close your eyes<br>
+            and make a wish ♡
+
+        </p>
+
+        <button
+            onclick="goTo(4);makeConfetti()"
+        >
+            Make a Wish ✨
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PAGE 4
+========================= -->
+
+<section class="page" id="page4">
+
+    <div class="float f1">♡</div>
+    <div class="float f2">🧸</div>
+    <div class="float f3">✦</div>
+    <div class="float f4">♡</div>
+
+    <div class="content">
+
+        <div class="script">
+            something special is waiting...
+        </div>
+
+        <div
+            class="envelope-area"
+            onclick="openEnvelope()"
+        >
+
+            <div class="teddy t1">
+                🧸
+            </div>
+
+            <div class="teddy t2">
+                🧸
+            </div>
+
+            <div class="envelope-heart eh1">
+                ♡
+            </div>
+
+            <div class="envelope-heart eh2">
+                ♡
+            </div>
+
+            <div class="envelope">
+
+                <div class="envelope-text">
+                    For U, My Love ♡
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="subtitle">
+            tap the envelope ♡
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PAGE 5
+========================= -->
+
+<section class="page" id="page5">
+
+    <div class="float f1">♡</div>
+    <div class="float f2">✦</div>
+    <div class="float f3">♡</div>
+    <div class="float f4">✧</div>
+
+    <div class="content">
+
+        <div class="letter">
+
+            <p class="my-love">
+                My love..
+            </p>
+
+            <p>
+
+                Happy Birthday to the one who makes my world softer
+                and my days brighter. Your smile brings me peace,
+                your presence feels like home, and your happiness
+                will always matter to me the most. I may not be perfect,
+                but I promise to choose you — on good days, hard days,
+                and everything in between. You matter more than you know,
+                today and always.
+
+            </p>
+
+            <p class="signature">
+
+                Forever yours,<br>
+
+                <strong>
+                    My Darling ♡
+                </strong>
+
+            </p>
+
+        </div>
+
+        <button onclick="goTo(6)">
+            See Our Cute Pics ♡
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PAGE 6
+========================= -->
+
+<section class="page" id="page6">
+
+    <div class="float f1">♡</div>
+    <div class="float f2">✦</div>
+    <div class="float f3">♡</div>
+    <div class="float f4">🎀</div>
+
+    <div class="content gallery-card">
+
+        <div class="script">
+            little pieces of us...
+        </div>
+
+        <!-- NO PHOTO TITLES -->
+
+        <div class="photo-frame">
+
+            <img
+                id="photo"
+                src="childhood.jpeg"
+                alt="Memory"
+            >
+
+        </div>
+
+        <div>
+
+            <button
+                class="arrow"
+                onclick="previousPhoto()"
+            >
+                ←
+            </button>
+
+            <button
+                class="arrow"
+                onclick="nextPhoto()"
+            >
+                →
+            </button>
+
+        </div>
+
+        <div
+            class="counter"
+            id="counter"
+        >
+            1 / 3
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PAGE 7
+========================= -->
+
+<section class="page" id="page7">
+
+    <div class="float f1">♡</div>
+    <div class="float f2">🥺</div>
+    <div class="float f3">✦</div>
+    <div class="float f4">♡</div>
+
+    <div class="content bubu-card">
+
+        <div class="bubu">
+            🧸
+        </div>
+
+        <div class="bubu-question">
+
+            Are you sure it's your birthday? 😭
+
+        </div>
+
+        <button onclick="goTo(1)">
+
+            Okay, Try Again ♡
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<script>
+
+/* =========================
+   PAGE NAVIGATION
+========================= */
+
+function goTo(page){
+
+    document
+    .querySelectorAll(".page")
+    .forEach(function(p){
+
+        p.classList.remove("active");
+
+    });
+
+    document
+    .getElementById("page"+page)
+    .classList.add("active");
+
+    window.scrollTo({
+
+        top:0,
+
+        behavior:"smooth"
+
+    });
+
+}
+
+
+/* =========================
+   ENVELOPE
+========================= */
+
+function openEnvelope(){
+
+    const envelope =
+        document.querySelector(".envelope");
+
+    envelope.style.transform =
+        "translateY(-20px) scale(1.04)";
+
+    setTimeout(function(){
+
+        goTo(5);
+
+    },500);
+
+}
+
+
+/* =========================
+   PHOTO GALLERY
+========================= */
+
+const photos=[
+
+    "childhood.jpeg",
+
+    "fav2.jpeg",
+
+    "fav3.jpeg"
+
+];
+
+let photoIndex=0;
+
+
+function updatePhoto(){
+
+    const image =
+        document.getElementById("photo");
+
+    image.style.opacity="0";
+
+    setTimeout(function(){
+
+        image.src =
+            photos[photoIndex];
+
+        document
+        .getElementById("counter")
+        .innerText =
+            (photoIndex+1)
+            + " / "
+            + photos.length;
+
+        image.style.opacity="1";
+
+    },200);
+
+}
+
+
+function nextPhoto(){
+
+    if(
+        photoIndex
+        <
+        photos.length-1
+    ){
+
+        photoIndex++;
+
+        updatePhoto();
+
+    }
+
+}
+
+
+function previousPhoto(){
+
+    if(photoIndex>0){
+
+        photoIndex--;
+
+        updatePhoto();
+
+    }
+
+}
+
+
+/* =========================
+   CONFETTI
+========================= */
+
+function makeConfetti(){
+
+    const symbols=[
+
+        "♡",
+        "✦",
+        "✧",
+        "🎀",
+        "🤎",
+        "✨"
+
+    ];
+
+    for(
+        let i=0;
+        i<45;
+        i++
+    ){
+
+        const piece =
+            document.createElement("div");
+
+        piece.className =
+            "confetti";
+
+        piece.innerText =
+            symbols[
+                Math.floor(
+                    Math.random()
+                    *
+                    symbols.length
+                )
+            ];
+
+        piece.style.left =
+            Math.random()*100
+            + "vw";
+
+        piece.style.animationDuration =
+            (
+                2
+                +
+                Math.random()*2.5
+            )
+            + "s";
+
+        document.body.appendChild(piece);
+
+        setTimeout(function(){
+
+            piece.remove();
+
+        },5000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
